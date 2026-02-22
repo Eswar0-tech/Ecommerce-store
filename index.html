@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curated | Essentials</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Curated</div>
+        <ul class="nav-links">
+            <li><a href="#" onclick="filterProducts('all')">All</a></li>
+            <li><a href="#" onclick="filterProducts('home')">Home</a></li>
+            <li><a href="#" onclick="filterProducts('accessories')">Accessories</a></li>
+            <li><a href="#" onclick="filterProducts('tech')">Tech</a></li>
+        </ul>
+        <div class="cart-trigger" onclick="toggleCart()">
+            <span class="cart-icon">👜</span>
+            <span id="cart-count">0</span>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Essentials for everyday living</h1>
+        <p>A curated collection of quality goods, designed to last.</p>
+    </header>
+
+    <main id="product-grid" class="container">
+        </main>
+
+    <div id="cart-sidebar" class="sidebar">
+        <div class="sidebar-header">
+            <h2>Your Cart</h2>
+            <button class="close-btn" onclick="toggleCart()">✕</button>
+        </div>
+
+        <div id="cart-items"></div>
+
+        <div class="sidebar-footer">
+            <div class="total-row">
+                <span>Total:</span>
+                <span>₹<span id="total-price">0</span></span>
+            </div>
+            <button class="checkout-btn" onclick="checkout()">Checkout Now</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
